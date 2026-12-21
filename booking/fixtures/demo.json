@@ -1,0 +1,138 @@
+[
+{
+  "model": "booking.service",
+  "pk": 1,
+  "fields": {
+    "name": "Экспресс",
+    "price": "450.00",
+    "duration": 15
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 2,
+  "fields": {
+    "name": "Комплекс",
+    "price": "1200.00",
+    "duration": 45
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 3,
+  "fields": {
+    "name": "Мойка кузова",
+    "price": "750.00",
+    "duration": 30
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 4,
+  "fields": {
+    "name": "Уборка салона",
+    "price": "650.00",
+    "duration": 25
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 5,
+  "fields": {
+    "name": "Защитный воск",
+    "price": "500.00",
+    "duration": 20
+  }
+},
+{
+  "model": "booking.service",
+  "pk": 6,
+  "fields": {
+    "name": "Мойка грузовика",
+    "price": "2200.00",
+    "duration": 60
+  }
+},
+{
+  "model": "booking.box",
+  "pk": 1,
+  "fields": {
+    "name": "Бокс 01",
+    "kind": "car"
+  }
+},
+{
+  "model": "booking.box",
+  "pk": 2,
+  "fields": {
+    "name": "Бокс 02",
+    "kind": "truck"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 1,
+  "fields": {
+    "start": "2026-12-22T03:00:00Z",
+    "box": 1,
+    "service": 1,
+    "client": "Ирина",
+    "phone": "+7 000 000-00-01"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 2,
+  "fields": {
+    "start": "2026-12-22T04:00:00Z",
+    "box": 1,
+    "service": 2,
+    "client": "Лев",
+    "phone": "+7 000 000-00-02"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 3,
+  "fields": {
+    "start": "2026-12-22T05:00:00Z",
+    "box": 1,
+    "service": 3,
+    "client": "Анна",
+    "phone": "+7 000 000-00-03"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 4,
+  "fields": {
+    "start": "2026-12-22T06:00:00Z",
+    "box": 1,
+    "service": 4,
+    "client": "Иван",
+    "phone": "+7 000 000-00-04"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 5,
+  "fields": {
+    "start": "2026-12-22T07:00:00Z",
+    "box": 1,
+    "service": 5,
+    "client": "Олег",
+    "phone": "+7 000 000-00-05"
+  }
+},
+{
+  "model": "booking.order",
+  "pk": 6,
+  "fields": {
+    "start": "2026-12-22T08:00:00Z",
+    "box": 2,
+    "service": 6,
+    "client": "Яна",
+    "phone": "+7 000 000-00-06"
+  }
+}
+]

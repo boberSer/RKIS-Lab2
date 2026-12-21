@@ -1,0 +1,36 @@
+body {
+    background: #f2f4f7;
+    color: #20344a;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 480px;
+    margin: 60px auto;
+    background: white;
+    border: 1px solid #d5dce3;
+}
+
+h1 {
+    margin: 0;
+    padding: 20px;
+    background: #20344a;
+    color: white;
+    font-size: 24px;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0;
+}
+
+dt, dd {
+    margin: 0;
+    padding: 16px;
+    border-top: 1px solid #d5dce3;
+}
+
+dd {
+    font-weight: bold;
+}

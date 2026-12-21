@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Студент</title>
+    <link rel="stylesheet" href="{% static 'test_app/student.css' %}">
+</head>
+<body>
+    <main>
+        <h1>Карточка студента</h1>
+        <dl>
+            <dt>Фамилия</dt>
+            <dd>{{ surname }}</dd>
+
+            <dt>Имя</dt>
+            <dd>{{ name }}</dd>
+
+            <dt>Отчество</dt>
+            <dd>{{ patronymic }}</dd>
+
+            <dt>Группа</dt>
+            <dd>{{ group }}</dd>
+        </dl>
+    </main>
+</body>
+</html>
